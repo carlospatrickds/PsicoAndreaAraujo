@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Ilustração de mãos cuidando de uma planta">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F9EFE3"/><stop offset="1" stop-color="#EFDFC9"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3C969"/><stop offset="1" stop-color="#E19A4B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg2)"/>
+  <circle cx="400" cy="380" r="235" fill="url(#sun)"/>
+  <circle cx="400" cy="380" r="235" fill="none" stroke="#D9A441" stroke-width="3" stroke-dasharray="4 14" opacity="0.7"/>
+  <!-- sprout -->
+  <g stroke="#445C4D" stroke-width="11" fill="none" stroke-linecap="round">
+    <path d="M400 560 V370"/>
+    <path d="M400 440 q-90 -18 -125 -95"/>
+    <path d="M400 410 q90 -18 125 -95"/>
+  </g>
+  <g fill="#5F7A68">
+    <ellipse cx="258" cy="332" rx="66" ry="32" transform="rotate(-42 258 332)"/>
+    <ellipse cx="542" cy="302" rx="66" ry="32" transform="rotate(-38 542 302)"/>
+    <ellipse cx="400" cy="330" rx="52" ry="26" transform="rotate(-8 400 330)"/>
+  </g>
+  <g fill="#7FA08B">
+    <ellipse cx="300" cy="380" rx="44" ry="20" transform="rotate(-30 300 380)"/>
+    <ellipse cx="500" cy="355" rx="44" ry="20" transform="rotate(-18 500 355)"/>
+  </g>
+  <!-- soil / hands mound -->
+  <path d="M190 640 q210 -70 420 0 q60 20 55 70 q-5 55 -85 65 H220 q-80 -10 -85 -65 q-5 -50 55 -70Z" fill="#8A5A3B"/>
+  <path d="M230 650 q170 -52 340 0" stroke="#6E4529" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- cupped hands -->
+  <path d="M150 700 q110 150 250 150 q140 0 250 -150 q-60 -30 -120 -18 q-70 14 -130 14 q-60 0 -130 -14 q-60 -12 -120 18Z" fill="#F2C49B"/>
+  <path d="M150 700 q110 150 250 150 q140 0 250 -150" fill="none" stroke="#D69A6B" stroke-width="6"/>
+  <!-- sleeves -->
+  <path d="M90 640 L185 690 L140 800 L40 740Z" fill="#5F7A68"/>
+  <path d="M710 640 L615 690 L660 800 L760 740Z" fill="#C17C5C"/>
+  <!-- sparkles -->
+  <g fill="#C17C5C">
+    <circle cx="150" cy="220" r="11"/><circle cx="655" cy="180" r="14"/>
+    <circle cx="700" cy="330" r="8"/><circle cx="105" cy="420" r="8"/>
+  </g>
+  <g fill="#D9A441"><circle cx="215" cy="130" r="8"/><circle cx="590" cy="105" r="9"/></g>
+  <!-- ground leaves -->
+  <g fill="#5F7A68" opacity="0.8">
+    <ellipse cx="180" cy="910" rx="52" ry="18" transform="rotate(-24 180 910)"/>
+    <ellipse cx="630" cy="920" rx="52" ry="18" transform="rotate(22 630 920)"/>
+  </g>
+</svg>
