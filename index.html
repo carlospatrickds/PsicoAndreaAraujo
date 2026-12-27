@@ -151,7 +151,7 @@
   .plan.featured{border-color:var(--sage);box-shadow:var(--shadow);transform:scale(1.03)}
   .badge{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--terra);color:#fff;font-size:.78rem;font-weight:800;letter-spacing:.06em;padding:7px 18px;border-radius:999px;white-space:nowrap}
   .plan h3{font-size:1.35rem}
-  .price{font-family:'Fraunces',serif;font-size:2.7rem;margin:14px 0 4px}
+  .price{font-family:'Fraunces',serif;font-size:2.3rem;margin:14px 0 4px}
   .price small{font-size:1rem;color:var(--muted);font-family:'Inter',sans-serif}
   .plan ul{list-style:none;margin:22px 0 28px;display:grid;gap:12px;color:#4a463f;font-size:.95rem}
   .plan li{display:flex;gap:10px}
@@ -232,7 +232,7 @@
       <a href="#sobre">Sobre mim</a>
       <a href="#como-funciona">Como funciona</a>
       <a href="#depoimentos">Depoimentos</a>
-      <a href="#valores">Valores</a>
+      <a href="#valores">Formatos</a>
       <a href="#faq">Dúvidas</a>
     </nav>
     <div class="nav-cta">
@@ -362,19 +362,19 @@
   </div>
 </section>
 
-<!-- PLANS -->
+<!-- PLANS / FORMATOS -->
 <section id="valores">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">Investimento</span>
-      <h2>Cuidar da mente cabe <em>no seu bolso</em></h2>
-      <p class="lead">Valores transparentes, sem taxas escondidas. Primeira conversa gratuita, sempre.</p>
+      <span class="eyebrow">Formatos de atendimento</span>
+      <h2>Formatos pensados <em>para o seu ritmo</em></h2>
+      <p class="lead">Atendimento acolhedor e individualizado. Os valores são conversados diretamente no WhatsApp, de forma transparente e sem compromisso.</p>
     </div>
     <div class="grid2">
       <div class="plan reveal">
         <h3>Sessão avulsa</h3>
         <p style="color:var(--muted);font-size:.92rem">Ideal para começar ou para demandas pontuais</p>
-        <div class="price"><span data-sheet="preco_avulsa">R$ 000,00</span><small> / sessão</small></div>
+        <div class="price"><span data-sheet="preco_avulsa" id="preco_avulsa">Sob consulta</span><small id="preco_avulsa_label" style="display:none"> / sessão</small></div>
         <ul>
           <li>Sessão de 50 minutos por vídeo</li>
           <li>Horários flexíveis, inclusive sábado</li>
@@ -382,13 +382,13 @@
           <li>Recibo para reembolso do convênio</li>
           <li class="off">Acompanhamento entre sessões</li>
         </ul>
-        <a class="btn btn-ghost" href="#agendar" style="width:100%">Agendar sessão avulsa</a>
+        <a class="btn btn-ghost" href="#agendar" style="width:100%">Consultar disponibilidade</a>
       </div>
       <div class="plan featured reveal">
-        <span class="badge" data-sheet="badge_pacote">MAIS ESCOLHIDO · ECONOMIZE 25%</span>
+        <span class="badge" data-sheet="badge_pacote">ACOMPANHAMENTO CONTÍNUO</span>
         <h3>Pacote mensal</h3>
         <p style="color:var(--muted);font-size:.92rem">4 sessões para um processo terapêutico contínuo</p>
-        <div class="price"><span data-sheet="preco_mensal">R$ 000,00</span><small> / mês</small></div>
+        <div class="price"><span data-sheet="preco_mensal" id="preco_mensal">Sob consulta</span><small id="preco_mensal_label" style="display:none"> / mês</small></div>
         <ul>
           <li>4 sessões de 50 minutos por vídeo</li>
           <li>Horário fixo semanal reservado</li>
@@ -396,7 +396,7 @@
           <li>Recibo para reembolso do convênio</li>
           <li>Acompanhamento por mensagem entre sessões</li>
         </ul>
-        <a class="btn btn-primary" href="#agendar" style="width:100%">Começar com o pacote →</a>
+        <a class="btn btn-primary" href="#agendar" style="width:100%">Conversar no WhatsApp →</a>
       </div>
     </div>
     <p class="note" data-sheet="nota_pagamento">💳 Pix, cartão de crédito ou boleto · Primeira conversa de 15 min gratuita e sem compromisso</p>
@@ -485,7 +485,7 @@
       <nav class="foot-links">
         <a href="#especialidades">Especialidades</a>
         <a href="#sobre">Sobre</a>
-        <a href="#valores">Valores</a>
+        <a href="#valores">Formatos</a>
         <a href="#faq">Dúvidas</a>
         <a href="#agendar">Agendar</a>
       </nav>
@@ -675,6 +675,16 @@
         const key = el.getAttribute('data-sheet');
         if (dados[key]) el.textContent = dados[key];
       });
+
+      // Mostra "/ sessão" e "/ mês" apenas quando o valor contiver "R$"
+      const avulsaLabel = document.getElementById('preco_avulsa_label');
+      if (avulsaLabel && dados.preco_avulsa) {
+        avulsaLabel.style.display = dados.preco_avulsa.includes('R$') ? 'inline' : 'none';
+      }
+      const mensalLabel = document.getElementById('preco_mensal_label');
+      if (mensalLabel && dados.preco_mensal) {
+        mensalLabel.style.display = dados.preco_mensal.includes('R$') ? 'inline' : 'none';
+      }
 
       if (dados.whatsapp_numero) {
         const num = dados.whatsapp_numero.replace(/\D/g, '');
