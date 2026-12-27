@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Andrea Araújo — Psicóloga | Terapia Online</title>
 <meta name="description" content="Terapia online com psicóloga especializada em ansiedade, depressão e relacionamentos. Agende sua primeira sessão e comece a cuidar da sua saúde mental.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,7 +22,7 @@
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip}
   img{max-width:100%;display:block}
   a{text-decoration:none;color:inherit}
   .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
@@ -44,7 +44,18 @@
   .reveal.visible{opacity:1;transform:none}
 
   /* HEADER */
-  header{position:fixed;inset:0 0 auto;z-index:100;background:rgba(251,247,241,.88);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:.3s}
+  header{
+    position:fixed;
+    top:0; left:0; right:0;
+    width:100%;
+    z-index:100;
+    padding-top:env(safe-area-inset-top);
+    background:rgba(251,247,241,.94);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid transparent;
+    transition:.3s;
+  }
   header.scrolled{border-color:var(--line);box-shadow:0 6px 24px rgba(0,0,0,.05)}
   .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
   .logo{display:flex;align-items:center;gap:12px;font-weight:800}
@@ -200,7 +211,7 @@
   @media(max-width:640px){
     .grid3,.grid2,.steps{grid-template-columns:1fr}
     .plan.featured{transform:none}
-    .menu{display:none;position:absolute;top:76px;left:0;right:0;background:var(--bg);flex-direction:column;padding:24px;gap:18px;border-bottom:1px solid var(--line);box-shadow:var(--shadow-sm)}
+    .menu{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;padding:24px;gap:18px;border-bottom:1px solid var(--line);box-shadow:var(--shadow-sm)}
     .menu.open{display:flex}
     .burger{display:block}
     .nav-cta .btn{display:none}
@@ -297,7 +308,7 @@
 <!-- ABOUT -->
 <section class="about" id="sobre">
   <div class="wrap about-grid">
-    <img class="reveal" src="img-sobre.png" alt="Ilustração de mãos cuidando de uma planta que brota, símbolo de acolhimento e crescimento">
+    <img class="reveal" src="img-sobre.png" alt="Ilustração da psicóloga Andrea Araújo">
     <div class="reveal">
       <span class="eyebrow">Sobre mim</span>
       <h2>Olá, eu sou <em>Andrea Araújo</em></h2>
