@@ -347,7 +347,7 @@
     <div class="sec-head reveal" style="margin-bottom:40px">
       <span class="eyebrow" style="background:rgba(255,255,255,.12);color:#F3D9C8;border-color:rgba(255,255,255,.2)">Depoimentos</span>
       <h2>Histórias de quem <em>começou</em></h2>
-      <p class="lead">Nomes alterados para preservar o sigilo terapêutico.</p>
+      <p class="lead">Exemplos ilustrativos criados apenas para demonstração do layout.</p>
     </div>
     <div class="testi-box reveal">
       <div class="stars" style="font-size:1.3rem;margin-bottom:18px">★★★★★</div>
@@ -514,10 +514,10 @@
 
   // Testimonials
   const testimonials = [
-    {q:'"Eu vivia com a cabeça a mil por hora e achava que era meu jeito. Em 3 meses de terapia, aprendi a respirar antes de reagir. Hoje consigo dormir — e isso mudou tudo."', a:'Camila, 32 anos', r:'Ansiedade · São Paulo, SP'},
-    {q:'"Procurei ajuda depois de um término que não conseguia superar. A Andréa me ajudou a entender meus padrões e a me respeitar mais. Foi o melhor investimento que já fiz."', a:'Juliana, 28 anos', r:'Relacionamentos · Belo Horizonte, MG'},
-    {q:'"Eu tinha vergonha de fazer terapia online. Mas foi libertador: faço do meu quarto, sem sair de casa. O acompanhamento entre sessões faz toda a diferença nos dias difíceis."', a:'Rafael, 41 anos', r:'Estresse e burnout · Curitiba, PR'},
-    {q:'"Depois da perda do meu pai, eu não via saída. Ter um espaço semanal só meu, sem julgamentos, me ajudou a recomeçar no meu tempo. Recomendo de olhos fechados."', a:'Fernanda, 36 anos', r:'Luto · Recife, PE'}
+    {q:'"Eu vivia com a cabeça a mil por hora e achava que era meu jeito. Em 3 meses de terapia, aprendi a respirar antes de reagir. Hoje consigo dormir — e isso mudou tudo."', a:'Depoimento criado para demonstração', r:'Exemplo ilustrativo · Ansiedade'},
+    {q:'"Procurei ajuda depois de um término que não conseguia superar. A Andréa me ajudou a entender meus padrões e a me respeitar mais. Foi o melhor investimento que já fiz."', a:'Depoimento criado para demonstração', r:'Exemplo ilustrativo · Relacionamentos'},
+    {q:'"Eu tinha vergonha de fazer terapia online. Mas foi libertador: faço do meu quarto, sem sair de casa. O acompanhamento entre sessões faz toda a diferença nos dias difíceis."', a:'Depoimento criado para demonstração', r:'Exemplo ilustrativo · Estresse e burnout'},
+    {q:'"Depois da perda do meu pai, eu não via saída. Ter um espaço semanal só meu, sem julgamentos, me ajudou a recomeçar no meu tempo. Recomendo de olhos fechados."', a:'Depoimento criado para demonstração', r:'Exemplo ilustrativo · Luto'}
   ];
   let tIndex = 0, tTimer;
   const quoteEl = document.getElementById('quote'), authorEl = document.getElementById('quoteAuthor'), dotsEl = document.getElementById('dots');
@@ -607,7 +607,6 @@
     const topic = document.getElementById('topic').value;
     const when = document.getElementById('when').value;
     const extra = document.getElementById('msg').value.trim();
-    // Envia para o WhatsApp da psicóloga já preenchido
     const lines = [
       'Olá, Andréa! Gostaria de agendar uma primeira conversa gratuita.',
       '',
