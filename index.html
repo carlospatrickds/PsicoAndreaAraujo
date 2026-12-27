@@ -673,17 +673,25 @@
 
       document.querySelectorAll('[data-sheet]').forEach(el => {
         const key = el.getAttribute('data-sheet');
-        if (dados[key]) el.textContent = dados[key];
+        const val = dados[key];
+        if (!val) return;
+        // Ignora valores antigos de placeholder ("R$ 000,00")
+        if ((key === 'preco_avulsa' || key === 'preco_mensal') && val.includes('000,00')) return;
+        // Ignora o selo antigo de desconto ("25%" / "ECONOMIZE")
+        if (key === 'badge_pacote' && (val.includes('25%') || val.toUpperCase().includes('ECONOMIZE'))) return;
+        el.textContent = val;
       });
 
-      // Mostra "/ sessão" e "/ mês" apenas quando o valor contiver "R$"
+      // Mostra "/ sessão" e "/ mês" apenas quando o texto exibido contiver "R$"
+      const avulsaEl = document.getElementById('preco_avulsa');
       const avulsaLabel = document.getElementById('preco_avulsa_label');
-      if (avulsaLabel && dados.preco_avulsa) {
-        avulsaLabel.style.display = dados.preco_avulsa.includes('R$') ? 'inline' : 'none';
+      if (avulsaEl && avulsaLabel) {
+        avulsaLabel.style.display = avulsaEl.textContent.includes('R$') ? 'inline' : 'none';
       }
+      const mensalEl = document.getElementById('preco_mensal');
       const mensalLabel = document.getElementById('preco_mensal_label');
-      if (mensalLabel && dados.preco_mensal) {
-        mensalLabel.style.display = dados.preco_mensal.includes('R$') ? 'inline' : 'none';
+      if (mensalEl && mensalLabel) {
+        mensalLabel.style.display = mensalEl.textContent.includes('R$') ? 'inline' : 'none';
       }
 
       if (dados.whatsapp_numero) {
