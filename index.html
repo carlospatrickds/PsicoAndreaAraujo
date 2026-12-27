@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Andrea Araújo — Psicóloga | Terapia Online</title>
+<title>Andréa Araújo — Psicóloga | Terapia Online</title>
 <meta name="description" content="Terapia online com psicóloga especializada em ansiedade, depressão e relacionamentos. Agende sua primeira sessão e comece a cuidar da sua saúde mental.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,7 +21,7 @@
     --shadow-sm:0 8px 24px rgba(60,50,35,.08);
   }
   *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;overflow-x:clip}
   body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip}
   img{max-width:100%;display:block}
   a{text-decoration:none;color:inherit}
@@ -45,12 +45,11 @@
 
   /* HEADER */
   header{
-    position:fixed;
-    top:0; left:0; right:0;
+    position:sticky;
+    top:0;
     width:100%;
     z-index:100;
-    padding-top:env(safe-area-inset-top);
-    background:rgba(251,247,241,.94);
+    background:rgba(251,247,241,.96);
     backdrop-filter:blur(14px);
     -webkit-backdrop-filter:blur(14px);
     border-bottom:1px solid transparent;
@@ -72,7 +71,7 @@
   .burger{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;line-height:1}
 
   /* HERO */
-  .hero{padding:150px 0 80px;position:relative}
+  .hero{padding:60px 0 80px;position:relative}
   .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 400px at 85% 10%,rgba(193,124,92,.16),transparent 60%),radial-gradient(700px 500px at 0% 90%,rgba(95,122,104,.14),transparent 60%);pointer-events:none}
   .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;position:relative}
   .hero h1{font-size:clamp(2.6rem,5.2vw,4.2rem);letter-spacing:-.025em;margin:18px 0 20px}
@@ -215,7 +214,7 @@
     .menu.open{display:flex}
     .burger{display:block}
     .nav-cta .btn{display:none}
-    .hero{padding-top:120px}
+    .hero{padding-top:40px}
     .hero-actions .btn{width:100%}
     .float-card{padding:12px 14px}
   }
@@ -226,7 +225,7 @@
 <header id="header">
   <div class="wrap nav">
     <a class="logo" href="#inicio">
-      <img class="logo-full" src="img-logo.png" alt="Andrea Araújo — Psicóloga Clínica · CRP 02/21301">
+      <img class="logo-full" src="img-logo.png" alt="Andréa Araújo — Psicóloga Clínica · CRP 02/21301">
     </a>
     <nav class="menu" id="menu">
       <a href="#especialidades">Especialidades</a>
@@ -308,10 +307,10 @@
 <!-- ABOUT -->
 <section class="about" id="sobre">
   <div class="wrap about-grid">
-    <img class="reveal" src="img-sobre.png" alt="Ilustração da psicóloga Andrea Araújo">
+    <img class="reveal" src="img-sobre.png" alt="Ilustração da psicóloga Andréa Araújo">
     <div class="reveal">
       <span class="eyebrow">Sobre mim</span>
-      <h2>Olá, eu sou <em>Andrea Araújo</em></h2>
+      <h2>Olá, eu sou <em>Andréa Araújo</em></h2>
       <p class="lead">Psicóloga clínica, pós-graduada em Psicologia Hospitalar e pós-graduanda em Avaliação Psicológica. Há 8 anos ajudo pessoas a compreenderem seus pensamentos, emoções e comportamentos — sem fórmulas prontas, com escuta genuína.</p>
       <ul class="about-list">
         <li><span class="check">✓</span><span><b>Escuta sem julgamentos</b> — um espaço onde você pode ser você mesmo.</span></li>
@@ -464,7 +463,7 @@
         <textarea id="msg" rows="3" placeholder="Escreva livremente, sem se preocupar..."></textarea>
 
         <button type="submit" class="btn btn-terra" style="width:100%">Quero agendar minha conversa gratuita →</button>
-        <p style="font-size:.78rem;color:var(--muted);text-align:center;margin-top:12px">Ao enviar, seu WhatsApp será aberto com a mensagem pronta para a Andrea. Sem spam, sem compromisso.</p>
+        <p style="font-size:.78rem;color:var(--muted);text-align:center;margin-top:12px">Ao enviar, seu WhatsApp será aberto com a mensagem pronta para a Andréa. Sem spam, sem compromisso.</p>
       </form>
       <div class="success" id="successBox">
         <div class="ok">✓</div>
@@ -480,7 +479,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <div class="logo" style="margin-bottom:12px"><span class="logo-full-box"><img class="logo-full" src="img-logo.png" alt="Andrea Araújo — Psicóloga Clínica · CRP 02/21301"></span></div>
+        <div class="logo" style="margin-bottom:12px"><span class="logo-full-box"><img class="logo-full" src="img-logo.png" alt="Andréa Araújo — Psicóloga Clínica · CRP 02/21301"></span></div>
         <p>Psicoterapia online para todo o Brasil,<br>com sigilo e acolhimento.</p>
       </div>
       <nav class="foot-links">
@@ -491,7 +490,7 @@
         <a href="#agendar">Agendar</a>
       </nav>
     </div>
-    <p class="disclaimer">Este site tem caráter informativo e não substitui acompanhamento profissional. Em caso de crise ou risco imediato, ligue <b style="color:#e8e2d4">188</b> (CVV — Centro de Valorização da Vida, gratuito e 24h) ou procure um serviço de emergência próximo. © 2026 Andrea Araújo. Todos os direitos reservados.</p>
+    <p class="disclaimer">Este site tem caráter informativo e não substitui acompanhamento profissional. Em caso de crise ou risco imediato, ligue <b style="color:#e8e2d4">188</b> (CVV — Centro de Valorização da Vida, gratuito e 24h) ou procure um serviço de emergência próximo. © 2026 Andréa Araújo. Todos os direitos reservados.</p>
   </div>
 </footer>
 
@@ -516,7 +515,7 @@
   // Testimonials
   const testimonials = [
     {q:'"Eu vivia com a cabeça a mil por hora e achava que era meu jeito. Em 3 meses de terapia, aprendi a respirar antes de reagir. Hoje consigo dormir — e isso mudou tudo."', a:'Camila, 32 anos', r:'Ansiedade · São Paulo, SP'},
-    {q:'"Procurei ajuda depois de um término que não conseguia superar. A Andrea me ajudou a entender meus padrões e a me respeitar mais. Foi o melhor investimento que já fiz."', a:'Juliana, 28 anos', r:'Relacionamentos · Belo Horizonte, MG'},
+    {q:'"Procurei ajuda depois de um término que não conseguia superar. A Andréa me ajudou a entender meus padrões e a me respeitar mais. Foi o melhor investimento que já fiz."', a:'Juliana, 28 anos', r:'Relacionamentos · Belo Horizonte, MG'},
     {q:'"Eu tinha vergonha de fazer terapia online. Mas foi libertador: faço do meu quarto, sem sair de casa. O acompanhamento entre sessões faz toda a diferença nos dias difíceis."', a:'Rafael, 41 anos', r:'Estresse e burnout · Curitiba, PR'},
     {q:'"Depois da perda do meu pai, eu não via saída. Ter um espaço semanal só meu, sem julgamentos, me ajudou a recomeçar no meu tempo. Recomendo de olhos fechados."', a:'Fernanda, 36 anos', r:'Luto · Recife, PE'}
   ];
@@ -608,9 +607,8 @@
     const topic = document.getElementById('topic').value;
     const when = document.getElementById('when').value;
     const extra = document.getElementById('msg').value.trim();
-    // Envia para o WhatsApp da psicóloga já preenchido
     const lines = [
-      'Olá, Andrea! Gostaria de agendar uma primeira conversa gratuita.',
+      'Olá, Andréa! Gostaria de agendar uma primeira conversa gratuita.',
       '',
       `Nome: ${name.value.trim()}`,
       `WhatsApp: ${phone.value}`,
